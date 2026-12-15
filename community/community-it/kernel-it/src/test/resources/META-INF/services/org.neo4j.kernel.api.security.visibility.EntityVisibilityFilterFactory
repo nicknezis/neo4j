@@ -1,0 +1,2 @@
+org.neo4j.kernel.impl.api.security.visibility.ClassificationFilterFactory
+org.neo4j.kernel.impl.api.security.visibility.AnyPropertyFilterFactory
